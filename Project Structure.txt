@@ -1,0 +1,64 @@
+JWT authentication with Passport
+User registration and login
+bcrypt password hashing
+Protected routes with JWT guards
+PostgreSQL with TypeORM
+Input validation
+CORS for frontend
+Frontend:
+Registration and login pages
+Protected dashboard
+Auth context for state
+Axios API client
+Responsive UI
+
+
+Smart-Task_Manager/
+├── backend/                    # NestJS Backend API
+│   ├── src/
+│   │   ├── auth/              # Authentication module
+│   │   │   ├── dto/           # Data Transfer Objects
+│   │   │   │   ├── login.dto.ts
+│   │   │   │   └── register.dto.ts
+│   │   │   ├── entities/      # Database entities
+│   │   │   │   └── user.entity.ts
+│   │   │   ├── guards/        # Route guards
+│   │   │   │   └── jwt-auth.guard.ts
+│   │   │   ├── strategies/    # Passport strategies
+│   │   │   │   ├── jwt.strategy.ts
+│   │   │   │   └── local.strategy.ts
+│   │   │   ├── auth.controller.ts
+│   │   │   ├── auth.service.ts
+│   │   │   └── auth.module.ts
+│   │   ├── app.module.ts
+│   │   └── main.ts
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── nest-cli.json
+├── frontend/                   # Next.js Frontend
+│   ├── src/
+│   │   ├── app/
+│   │   │   ├── dashboard/
+│   │   │   │   ├── page.tsx   # Protected dashboard
+│   │   │   │   └── layout.tsx
+│   │   │   ├── login/
+│   │   │   │   └── page.tsx   # Login page
+│   │   │   ├── register/
+│   │   │   │   └── page.tsx   # Registration page
+│   │   │   ├── layout.tsx
+│   │   │   ├── page.tsx       # Root page
+│   │   │   └── globals.css
+│   │   ├── contexts/
+│   │   │   └── AuthContext.tsx # Auth state management
+│   │   └── lib/
+│   │       └── api.ts         # API client
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── next.config.js
+├── docker-compose.yml          # PostgreSQL container
+├── package.json               # Root package with scripts
+├── setup.bat                  # Windows setup script
+├── setup.sh                   # Unix/Linux setup script
+├── README.md                  # Full documentation
+├── QUICKSTART.md             # Quick start guide
+└── PROJECT_SUMMARY.md        # Project overview

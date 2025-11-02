@@ -1,0 +1,13 @@
+'use client'
+
+import React from 'react'
+import { AuthProvider } from '@/contexts/AuthContext'
+
+interface ProvidersProps {
+  children: React.ReactNode
+}
+
+export function Providers({ children }: ProvidersProps) {
+  return React.createElement(AuthProvider, null, children)
+}
+
